@@ -1,4 +1,5 @@
 import json
+import time
 
 import fitz
 import pytest
@@ -107,21 +108,32 @@ def test_equal_rank_conflict_shows_both_dates(isolated):
 
 
 def test_replacement_removes_old_passages_and_rebinds_circular(isolated):
-    with db.connect() as conn:
-        old = conn.execute("SELECT * FROM documents WHERE id=2").fetchone()
-        new_pdf = fitz.open()
-        page = new_pdf.new_page()
-        page.insert_text((50, 90), "Clause 505.3. WMM baseline compaction must reach 97 percent of maximum dry density.")
-        page.insert_text((50, 130), "Clause 401.5. GSB compacted thickness was revised in this corrected version.")
-        filename = "corrected-spec.pdf"
-        new_pdf.save(db.DATA_DIR / "pdfs" / filename)
-        new_pdf.close()
-        conn.execute("UPDATE documents SET active=0 WHERE id=2")
-        conn.execute("UPDATE documents SET active=0 WHERE amends_document_id=2")
-        new_id = conn.execute("""INSERT INTO documents(title,filename,doc_type,issue_date,effective_date,package,replaces_id)
-                                 VALUES(?,?,?,?,?,?,?)""",
-                              (old["title"], filename, old["doc_type"], old["issue_date"], old["effective_date"], "all", 2)).lastrowid
-    indexer.process_document(new_id)
+    new_pdf = fitz.open()
+    page = new_pdf.new_page()
+    page.insert_text((50, 90), "Clause 505.3. WMM baseline compaction must reach 97 percent of maximum dry density.")
+    page.insert_text((50, 130), "Clause 401.5. GSB compacted thickness was revised in this corrected version.")
+    payload = new_pdf.tobytes()
+    new_pdf.close()
+    with TestClient(isolated) as client:
+        client.post("/api/login", json={"username": "admin", "password": "admin123"})
+        uploaded = client.post("/api/documents", files={"file": ("corrected.pdf", payload, "application/pdf")},
+                               data={"title": "Technical Specification", "doc_type": "specification",
+                                     "issue_date": "2025-01-02", "effective_date": "2025-01-02",
+                                     "package": "all", "replaces_id": "2"})
+        assert uploaded.status_code == 200
+        new_id = uploaded.json()["id"]
+        with db.connect() as conn:
+            assert conn.execute("SELECT active FROM documents WHERE id=2").fetchone()[0] == 0
+            assert conn.execute("SELECT COUNT(*) FROM chunks WHERE document_id=2").fetchone()[0] == 0
+        deadline = time.monotonic() + 8
+        while time.monotonic() < deadline:
+            with db.connect() as conn:
+                status = conn.execute("SELECT status FROM documents WHERE id=?", (new_id,)).fetchone()[0]
+            if status == "ready":
+                break
+            time.sleep(.1)
+        assert status == "ready"
+        assert client.get("/api/documents/2/file").status_code == 404
     with db.connect() as conn:
         head = user(conn, "head")
         passages = retrieve(conn, head, "WMM baseline compaction", "2026-01-01")
@@ -129,9 +141,6 @@ def test_replacement_removes_old_passages_and_rebinds_circular(isolated):
         assert conn.execute("SELECT amends_document_id FROM documents WHERE id=4").fetchone()[0] == new_id
         result = answer(conn, head, "What does clause 505.3 say?", "2026-01-01")
         assert {c["document_id"] for c in result["citations"]} == {new_id, 4}
-    with TestClient(isolated) as client:
-        client.post("/api/login", json={"username": "head", "password": "head123"})
-        assert client.get("/api/documents/2/file").status_code == 404
 
 
 def test_feedback_is_owned_and_admin_only(isolated):

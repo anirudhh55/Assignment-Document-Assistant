@@ -185,6 +185,7 @@ async def upload_document(session: str | None = Cookie(None), file: UploadFile =
             db.execute("BEGIN IMMEDIATE")
             if replaces_id:
                 db.execute("UPDATE documents SET active=0 WHERE id=?", (replaces_id,))
+                db.execute("DELETE FROM chunks WHERE document_id=?", (replaces_id,))
                 db.execute("UPDATE documents SET active=0 WHERE amends_document_id=? AND doc_type='circular'",
                            (replaces_id,))
             cur = db.execute("""INSERT INTO documents(title,filename,doc_type,issue_date,effective_date,package,

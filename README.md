@@ -64,7 +64,7 @@ Admin upload → PDF validation → durable documents queue → indexing thread
                                                └─ Tesseract OCR for image-only pages
 ```
 
-SQLite stores `users`, `user_packages`, hashed `sessions`, `documents`, `chunks`, FTS5 `chunk_fts`, `conversations`, `messages`, and `feedback`. PDF bytes live as files under `DATA_DIR/pdfs`. Each chunk records document ID, physical page number, clause number if found, kind (`text`, `clause`, `table`, `ocr`), text, and highlight rectangles. The original document remains physically stored for audit but is inactive and inaccessible after replacement.
+SQLite stores `users`, `user_packages`, hashed `sessions`, `documents`, `chunks`, FTS5 `chunk_fts`, `conversations`, `messages`, and `feedback`. PDF bytes live as files under `DATA_DIR/pdfs`. Each chunk records document ID, physical page number, clause number if found, kind (`text`, `clause`, `table`, `ocr`), text, and highlight rectangles. Replacement deletes the old chunks from FTS5 immediately. The old PDF remains physically stored for audit but is inactive and inaccessible.
 
 The stack is FastAPI + SQLite FTS5 + PyMuPDF + Tesseract + plain JavaScript. It has one application process, no external database or search server, and starts with sample data. FTS5 handles exact clause and keyword searches; clause number lookup is boosted explicitly. This is suitable for the case study size and easy to run on the panel's laptop. At larger scale, move storage and queues to managed services.
 
