@@ -1,0 +1,14 @@
+services:
+  assistant:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+      DATA_DIR: /app/data
+      COOKIE_SECURE: ${COOKIE_SECURE:-0}
+    volumes:
+      - assistant_data:/app/data
+volumes:
+  assistant_data:

@@ -1,0 +1,346 @@
+{
+  "questions": 27,
+  "top5_hits": 27,
+  "top5_rate": 1.0,
+  "answer_cites": 27,
+  "citation_rate": 1.0,
+  "results": [
+    {
+      "question": "How many days to issue an interim payment certificate?",
+      "document": "Contract Conditions",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Contract Conditions p1",
+        "Contract Conditions p2",
+        "Contract Conditions p2"
+      ]
+    },
+    {
+      "question": "What does clause 13.3 say?",
+      "document": "Contract Conditions",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Contract Conditions p1"
+      ]
+    },
+    {
+      "question": "When is the monthly progress statement due?",
+      "document": "Contract Conditions",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Contract Conditions p1",
+        "Contract Conditions p1",
+        "PKG-1 Meeting Minutes 12 p1"
+      ]
+    },
+    {
+      "question": "How much notice is required before a new work activity?",
+      "document": "Contract Conditions",
+      "page": 2,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Contract Conditions p2",
+        "Scanned Site Safety Memo p1",
+        "Quality Manual p2",
+        "Contract Conditions p2"
+      ]
+    },
+    {
+      "question": "What is the claim notice deadline?",
+      "document": "Contract Conditions",
+      "page": 2,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Contract Conditions p2",
+        "Contract Conditions p2"
+      ]
+    },
+    {
+      "question": "When must unexpected ground conditions be reported?",
+      "document": "Contract Conditions",
+      "page": 3,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Contract Conditions p3",
+        "Contract Conditions p1",
+        "Contract Conditions p2",
+        "Contract Conditions p3",
+        "Scanned Site Safety Memo p1"
+      ]
+    },
+    {
+      "question": "What happens before the engineer makes a determination?",
+      "document": "Contract Conditions",
+      "page": 3,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Contract Conditions p3",
+        "Quality Manual p2",
+        "Scanned Site Safety Memo p1",
+        "Technical Specification p2",
+        "Contract Conditions p1"
+      ]
+    },
+    {
+      "question": "What soaked CBR is required for GSB material?",
+      "document": "Technical Specification",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Technical Specification p1",
+        "Circular 07 - GSB Thickness p1",
+        "Circular 07 - GSB Thickness p1",
+        "Quality Manual p1",
+        "Quality Manual p2"
+      ]
+    },
+    {
+      "question": "What does clause 401.2 require?",
+      "document": "Technical Specification",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Technical Specification p1"
+      ]
+    },
+    {
+      "question": "What is the current GSB compacted thickness limit?",
+      "document": "Circular 07 - GSB Thickness",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Circular 07 - GSB Thickness p1",
+        "Technical Specification p1",
+        "Circular 07 - GSB Thickness p1",
+        "Quality Manual p1",
+        "Quality Manual p2"
+      ]
+    },
+    {
+      "question": "What is the current WMM compaction density?",
+      "document": "Circular 06 - WMM Density",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Circular 06 - WMM Density p1",
+        "Technical Specification p2",
+        "Circular 06 - WMM Density p1",
+        "Quality Manual p1",
+        "Quality Manual p2"
+      ]
+    },
+    {
+      "question": "When must WMM laying stop in rain?",
+      "document": "Technical Specification",
+      "page": 2,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Technical Specification p2",
+        "Circular 06 - WMM Density p1",
+        "Technical Specification p2",
+        "Scanned Site Safety Memo p1",
+        "Circular 07 - GSB Thickness p1"
+      ]
+    },
+    {
+      "question": "What DBM binder content is specified?",
+      "document": "Technical Specification",
+      "page": 3,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Technical Specification p3",
+        "Quality Manual p1"
+      ]
+    },
+    {
+      "question": "How is BC surface evenness checked?",
+      "document": "Technical Specification",
+      "page": 3,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Technical Specification p3",
+        "Quality Manual p2"
+      ]
+    },
+    {
+      "question": "What is the GSB gradation test frequency?",
+      "document": "Quality Manual",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Quality Manual p1",
+        "Quality Manual p2",
+        "Circular 07 - GSB Thickness p1",
+        "Circular 07 - GSB Thickness p1",
+        "Quality Manual p1"
+      ]
+    },
+    {
+      "question": "What is the WMM density test frequency?",
+      "document": "Quality Manual",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Quality Manual p1",
+        "Circular 06 - WMM Density p1",
+        "Circular 06 - WMM Density p1",
+        "Technical Specification p2",
+        "Quality Manual p2"
+      ]
+    },
+    {
+      "question": "What is the DBM core density test frequency?",
+      "document": "Quality Manual",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Quality Manual p1",
+        "Quality Manual p2",
+        "Circular 06 - WMM Density p1",
+        "Circular 06 - WMM Density p1",
+        "Quality Manual p1"
+      ]
+    },
+    {
+      "question": "What is the acceptance for DBM core density?",
+      "document": "Quality Manual",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Quality Manual p1",
+        "Circular 06 - WMM Density p1",
+        "Circular 06 - WMM Density p1",
+        "Quality Manual p2",
+        "Technical Specification p2"
+      ]
+    },
+    {
+      "question": "Which record is needed before subgrade?",
+      "document": "Quality Manual",
+      "page": 2,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Quality Manual p2",
+        "Scanned Site Safety Memo p1",
+        "Contract Conditions p2"
+      ]
+    },
+    {
+      "question": "Which record is needed before GSB?",
+      "document": "Quality Manual",
+      "page": 2,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Quality Manual p2",
+        "Scanned Site Safety Memo p1",
+        "Circular 07 - GSB Thickness p1",
+        "Circular 07 - GSB Thickness p1",
+        "Quality Manual p1"
+      ]
+    },
+    {
+      "question": "What is the hold point for BC?",
+      "document": "Quality Manual",
+      "page": 2,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Quality Manual p2",
+        "Quality Manual p2",
+        "Technical Specification p3"
+      ]
+    },
+    {
+      "question": "When is PKG-1 drainage drawing D4 due?",
+      "document": "PKG-1 Meeting Minutes 12",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "PKG-1 Meeting Minutes 12 p1",
+        "PKG-2 Meeting Minutes 18 p1"
+      ]
+    },
+    {
+      "question": "Who handles PKG-1 utility relocation at 12+300?",
+      "document": "PKG-1 Meeting Minutes 12",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "PKG-1 Meeting Minutes 12 p1",
+        "PKG-2 Meeting Minutes 18 p1",
+        "Contract Conditions p3"
+      ]
+    },
+    {
+      "question": "Who supplies the PKG-2 bridge bearings?",
+      "document": "PKG-2 Meeting Minutes 18",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "PKG-2 Meeting Minutes 18 p1",
+        "PKG-1 Meeting Minutes 12 p1"
+      ]
+    },
+    {
+      "question": "When is PKG-2 pier P4 inspection?",
+      "document": "PKG-2 Meeting Minutes 18",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "PKG-2 Meeting Minutes 18 p1",
+        "PKG-1 Meeting Minutes 12 p1"
+      ]
+    },
+    {
+      "question": "How many illuminated flagmen are needed for night paving?",
+      "document": "Scanned Site Safety Memo",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Scanned Site Safety Memo p1"
+      ]
+    },
+    {
+      "question": "What must the night shift supervisor check?",
+      "document": "Scanned Site Safety Memo",
+      "page": 1,
+      "top5_hit": true,
+      "answer_cites": true,
+      "retrieved": [
+        "Scanned Site Safety Memo p1",
+        "Circular 07 - GSB Thickness p1",
+        "Circular 06 - WMM Density p1",
+        "Technical Specification p1",
+        "Technical Specification p1"
+      ]
+    }
+  ]
+}

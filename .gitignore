@@ -1,0 +1,12 @@
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+*.db
+*.db-shm
+*.db-wal
+.venv/
+outputs/*.mp4
+outputs/deck-preview/
+outputs/*.inspect.ndjson
